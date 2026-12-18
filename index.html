@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFD21F">
+  <title>RankCut · Ranked videos for TikTok, Shorts and Reels</title>
+  <meta name="description" content="RankCut turns your clips into a ranked Top 5 video for TikTok, YouTube Shorts and Instagram Reels. Now in private beta: request access.">
+  <meta property="og:title" content="RankCut · Rank it. Cut it. Post it.">
+  <meta property="og:description" content="Ranked Top 5 videos for TikTok, Shorts and Reels, made in your browser. Now in private beta.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rankcut.digital/">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/landing.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="mast">
+    <a class="wordmark" href="/" aria-label="RankCut home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6"/><rect class="bar" x="6" y="7" width="20" height="4"/><rect class="bar" x="6" y="14" width="14" height="4"/><rect class="bar" x="6" y="21" width="8" height="4"/><path class="cut" d="M22 27 29 13"/></svg>
+      <span>RankCut</span>
+    </a>
+    <p class="mast-line">The ranked video chart <span aria-hidden="true">·</span> <span id="chartDate">This week</span></p>
+    <nav class="mast-nav" aria-label="Page">
+      <a href="#how">How it works</a>
+      <a href="#access">Private beta</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="mast-cta" href="mailto:support@rankcut.digital?subject=RankCut%20beta%20access">Request access</a>
+  </header>
+
+  <main id="main">
+    <section class="chart" aria-labelledby="headline">
+      <div class="chart-head">
+        <h1 id="headline">Rank it. Cut it. Post it.</h1>
+        <p class="lede">RankCut turns your clips into a ranked vertical video for TikTok, YouTube Shorts and Reels. Trim each clip, colour any word, export at 1080&times;1920. <strong>Now in private beta.</strong></p>
+        <div class="actions">
+          <a class="button button-primary" href="mailto:support@rankcut.digital?subject=RankCut%20beta%20access">Request access <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
+          <a class="button button-plain" href="#how">See how it works</a>
+        </div>
+        <p class="fine">Tell us what you&rsquo;d rank and where you post. We&rsquo;ll send an invite when a place opens.</p>
+      </div>
+
+      <figure class="phone-wrap">
+        <div class="phone">
+          <canvas id="demo" width="540" height="960" role="img" aria-label="Sample ranked video: Top 5 sunsets, playing each clip in turn with the ranked list on screen"></canvas>
+        </div>
+        <span class="tag tag-title">Your title</span>
+        <span class="tag tag-rank">Ranked list</span>
+        <span class="tag tag-word">Any word, any colour</span>
+        <span class="tag tag-clip">Clip trimmed to the moment</span>
+        <figcaption>Sample video. The clips are illustrations.</figcaption>
+        <button id="demoToggle" class="demo-toggle" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-pause" d="M6 4h3v12H6zM11 4h3v12h-3z"/><path class="i-play" d="M6 4l10 6-10 6z"/></svg><span>Pause</span></button>
+      </figure>
+
+      <div class="editor-strip">
+        <label class="title-field">
+          <span>Chart title</span>
+          <input id="demoTitle" type="text" maxlength="36" value="Top 5 sunsets I chased" autocomplete="off" spellcheck="false">
+        </label>
+        <div class="word-field">
+          <span id="wordHint">Click a word to change its colour</span>
+          <div id="demoWords" class="demo-words" aria-describedby="wordHint"></div>
+        </div>
+      </div>
+
+      <table class="chart-table" aria-label="The sample video's clips, in ranked order">
+        <thead>
+          <tr><th scope="col" class="c-rank">Rank</th><th scope="col" class="c-mark"><span class="sr-only">Playing</span></th><th scope="col">Clip</th><th scope="col" class="c-num hide-sm">In</th><th scope="col" class="c-num hide-sm">Out</th><th scope="col" class="c-num">Length</th></tr>
+        </thead>
+        <tbody id="demoRows"></tbody>
+      </table>
+    </section>
+
+    <section id="how" class="how" aria-labelledby="howTitle">
+      <h2 id="howTitle">Three steps from clips to posted</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-n" aria-hidden="true">1</span>
+          <div>
+            <h3>Add your clips</h3>
+            <p>Choose video files from your phone or computer. Up to 20 clips per video.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-n" aria-hidden="true">2</span>
+          <div>
+            <h3>Rank and style them</h3>
+            <p>Drag clips into order and trim each one to its best moment. Then frame the shot and colour the title and names word by word.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-n" aria-hidden="true">3</span>
+          <div>
+            <h3>Export and post</h3>
+            <p>Get an MP4 at 1080&times;1920 with sound, ready for TikTok, Shorts and Reels.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="notes" aria-labelledby="notesTitle">
+      <h2 id="notesTitle">What&rsquo;s in the editor</h2>
+      <dl class="notes-list">
+        <div><dt>Every word, any colour</dt><dd>Pick a colour for the whole title, or click single words to make <em>&ldquo;Top&nbsp;5&rdquo;</em> pop. The same goes for each ranked name.</dd></div>
+        <div><dt>Trim to the frame</dt><dd>Set the in and out points by dragging, by typing exact times, or by stopping the preview where you want them.</dd></div>
+        <div><dt>The preview is the video</dt><dd>What you see in the editor is exactly what you download. The text, framing and timing don't change.</dd></div>
+        <div><dt>Frame every clip</dt><dd>Zoom and shift landscape footage so the subject stays in the vertical frame.</dd></div>
+        <div><dt>Built for automation</dt><dd>An API makes ranked videos from a script, so a channel can publish a countdown every day.</dd></div>
+      </dl>
+    </section>
+
+    <section id="access" class="prices status" aria-labelledby="accessTitle">
+      <div class="prices-head">
+        <h2 id="accessTitle">Private beta</h2>
+        <p>RankCut is open to a small group of creators while we shape what comes next. There&rsquo;s nothing to buy right now.</p>
+      </div>
+      <div class="status-grid">
+        <div class="status-card">
+          <h3>Creators</h3>
+          <p>Post ranked videos and want a faster edit? Ask for an invite and tell us what you&rsquo;d rank.</p>
+          <a class="button button-ink" href="mailto:support@rankcut.digital?subject=RankCut%20beta%20access">Request access</a>
+        </div>
+        <div class="status-card">
+          <h3>Teams and partners</h3>
+          <p>Interested in RankCut for your platform, your channels, or as a product to take on? Let&rsquo;s talk.</p>
+          <a class="button button-plain" href="mailto:support@rankcut.digital?subject=RankCut%20partnership">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="questions" class="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">Questions</h2>
+      <details>
+        <summary>Can I try it today?</summary>
+        <p>RankCut is invite-only for now. <a href="mailto:support@rankcut.digital?subject=RankCut%20beta%20access">Email us</a> and we&rsquo;ll let you know when a place opens.</p>
+      </details>
+      <details>
+        <summary>What does it make?</summary>
+        <p>A vertical MP4 at 1080&times;1920: a title card, then each clip in ranked order with the countdown list on screen, in the colours you choose.</p>
+      </details>
+      <details>
+        <summary>Can I use my own footage?</summary>
+        <p>Yes, that&rsquo;s the point. Use clips you own or have permission to use.</p>
+      </details>
+      <details>
+        <summary>Who&rsquo;s behind RankCut?</summary>
+        <p>An independent developer in the UK. You can also reach me on <a href="https://www.linkedin.com/in/nitinchandnani/" rel="noopener">LinkedIn</a>.</p>
+      </details>
+    </section>
+
+    <section class="close" aria-labelledby="closeTitle">
+      <h2 id="closeTitle">Your top 5 is waiting.</h2>
+      <a class="button button-ink" href="mailto:support@rankcut.digital?subject=RankCut%20beta%20access">Request access <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg></a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a class="wordmark" href="/" aria-label="RankCut home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6"/><rect class="bar" x="6" y="7" width="20" height="4"/><rect class="bar" x="6" y="14" width="14" height="4"/><rect class="bar" x="6" y="21" width="8" height="4"/><path class="cut" d="M22 27 29 13"/></svg>
+      <span>RankCut</span>
+    </a>
+    <nav aria-label="Legal">
+      <a href="/privacy">Privacy</a>
+      <a href="https://www.linkedin.com/in/nitinchandnani/" rel="noopener">LinkedIn</a>
+      <a href="mailto:support@rankcut.digital">support@rankcut.digital</a>
+    </nav>
+    <p>&copy; <span id="year">2026</span> RankCut</p>
+  </footer>
+
+  <script src="/static/landing.js"></script>
+</body>
+</html>
